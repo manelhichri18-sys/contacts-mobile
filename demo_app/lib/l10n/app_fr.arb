@@ -1,0 +1,163 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Mon répertoire",
+  "welcomeBack": "Bon retour !",
+  "loginSubtitle": "Connectez-vous pour synchroniser vos contacts",
+  "createAccountTitle": "Créer un compte",
+  "signupSubtitle": "Inscrivez-vous pour commencer",
+  "fullNameLabel": "Nom complet",
+  "emailLabel": "Email",
+  "passwordLabel": "Mot de passe",
+  "confirmPasswordLabel": "Confirmer le mot de passe",
+  "rememberMe": "Se souvenir de moi",
+  "loginButton": "Se connecter",
+  "signupButton": "Créer un compte",
+  "noAccountPrompt": "Pas encore de compte ?",
+  "hasAccountPrompt": "Vous avez déjà un compte ?",
+  "fillAllFieldsError": "Veuillez remplir tous les champs",
+  "invalidEmailError": "Adresse email invalide",
+  "shortPasswordError": "Le mot de passe doit contenir au moins 6 caractères",
+  "passwordMismatchError": "Les mots de passe ne correspondent pas",
+  "loginSuccessTitle": "Connexion réussie",
+  "signupSuccessTitle": "Compte créé",
+  "welcomeUser": "Bienvenue {name}",
+  "@welcomeUser": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "okButton": "OK",
+  "homeHeadline": "Tous vos contacts, réunis au même endroit",
+  "contactsCount": "{count, plural, =0{0 contact} =1{1 contact} other{{count} contacts}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchHint": "Rechercher un contact...",
+  "favoritesOnly": "Favoris",
+  "allContactsFilter": "Tous",
+  "addContact": "Ajouter un contact",
+  "editContact": "Modifier le contact",
+  "contactDetails": "Détails du contact",
+  "phoneLabel": "Téléphone (facultatif)",
+  "companyLabel": "Organisation / Laboratoire (facultatif)",
+  "notesLabel": "Notes (facultatif)",
+  "favoriteLabel": "Marquer comme favori",
+  "requiredFieldError": "Champ obligatoire",
+  "cancelButton": "Annuler",
+  "createButton": "Créer",
+  "saveButton": "Enregistrer",
+  "editButton": "Modifier",
+  "deleteButton": "Supprimer",
+  "deleteContactTitle": "Supprimer le contact ?",
+  "deleteContactConfirm": "Voulez-vous supprimer {name} ?",
+  "@deleteContactConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyContactsTitle": "Aucun contact pour le moment",
+  "emptyContactsSubtitle": "Ajoutez vos collaborateurs et partenaires de recherche.",
+  "createFirstContact": "Créer un premier contact",
+  "noSearchResultsTitle": "Aucun résultat",
+  "noSearchResultsSubtitle": "Essayez un autre nom, email ou organisation.",
+  "refreshTooltip": "Actualiser",
+  "logoutTooltip": "Se déconnecter",
+  "languageTooltip": "Changer de langue (FR / AR)",
+  "modeRestLabel": "Synchronisé (Cloud)",
+  "modeSqliteLabel": "Hors ligne (Local)",
+  "switchToSqlite": "Passer en mode hors ligne",
+  "switchToRest": "Passer en mode en ligne",
+  "authRequiredMessage": "Connectez-vous pour synchroniser vos contacts",
+  "contactActionsTooltip": "Actions sur le contact",
+  "favoriteTooltip": "Favori",
+  "noPhone": "Aucun téléphone",
+  "noCompany": "Aucune organisation",
+  "noNotes": "Aucune note",
+  "updatedLabel": "Mis à jour",
+  "phoneSection": "Téléphone",
+  "emailSection": "Email",
+  "companySection": "Organisation",
+  "notesSection": "Notes",
+  "callButton": "Appeler",
+  "smsButton": "SMS",
+  "launchUrlError": "Impossible d'ouvrir {uri}",
+  "@launchUrlError": {
+    "placeholders": {
+      "uri": {
+        "type": "String"
+      }
+    }
+  },
+  "sortTooltip": "Trier les contacts",
+  "sortByDateDesc": "Plus récents",
+  "sortByDateAsc": "Plus anciens",
+  "sortByNameAsc": "Nom (A-Z)",
+  "sortByNameDesc": "Nom (Z-A)",
+  "csvTooltip": "Import / Export CSV",
+  "exportCsv": "Exporter en CSV",
+  "importCsv": "Importer un CSV",
+  "exportCsvSuccess": "Contacts exportés : {path}",
+  "@exportCsvSuccess": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "exportCsvEmpty": "Aucun contact à exporter",
+  "importCsvSuccess": "{count} contact(s) importé(s)",
+  "@importCsvSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCsvEmpty": "Aucun nouveau contact valide trouvé dans le fichier",
+  "csvError": "Erreur CSV : {error}",
+  "@csvError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "syncButton": "Synchroniser",
+  "syncSuccess": "Synchronisation réussie",
+  "offlineCachedBanner": "Mode hors ligne : copie locale affichée",
+  "duplicateContactError": "Un contact avec cet email existe déjà",
+  "callContactLabel": "Appeler {name}",
+  "@callContactLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "smsContactLabel": "Envoyer un SMS à {name}",
+  "@smsContactLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "favoriteAddLabel": "Ajouter aux favoris",
+  "favoriteRemoveLabel": "Retirer des favoris",
+  "avatarLabel": "Avatar de {name}",
+  "@avatarLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}

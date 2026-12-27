@@ -1,0 +1,23 @@
+# Python / pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Database
+backend/contacts.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment / secrets
+.env
+.env.*
+
+# IDE / OS
+.idea/
+.DS_Store
+Thumbs.db
